@@ -3794,32 +3794,62 @@
       },
       "last_updated": "1794749695"
     },
-  "122": {
-    "title": "No seu lugar",
-    "volume": "14",
-    "groups": {
-      "vacalos-e-mangas": [
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/0.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/1-2.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/3.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/4.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/5.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/6.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/7.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/8.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/9.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/10.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/11.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/12.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/13-14.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/15.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/16.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/17.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/18.jxl",
-        "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/credits.jxl"
-      ]
+    "122": {
+      "title": "No seu lugar",
+      "volume": "14",
+      "groups": {
+        "vacalos-e-mangas": [
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/0.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/1-2.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/3.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/4.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/5.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/6.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/7.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/8.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/9.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/10.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/11.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/12.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/13-14.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/15.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/16.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/17.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/18.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch122/credits.jxl"
+        ]
+      },
+      "last_updated": "1795645520"
     },
-    "last_updated": "1795645520"
-  }
+    "123": {
+      "title": "Are you ready?",
+      "volume": "14",
+      "groups": {
+        "vacalos-e-mangas": [
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/0.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/1.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/2.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/3.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/4.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/5.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/6.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/7.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/8.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/9.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/10.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/11.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/12.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/13.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/14.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/15.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/16.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/17.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/18.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/19.jxl",
+          "https://vacalos-e-mangas-host.up.railway.app/cingray/vol14/ch123/credits.jxl"
+        ]
+      },
+      "last_updated": "1796560601"
+    }
   }
 }
